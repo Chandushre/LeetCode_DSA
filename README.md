@@ -5,6 +5,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/Chandushre/LeetCode_DSA/tree/main/0001-two-sum/) | Easy |
+| [0414-third-maximum-number](https://github.com/Chandushre/LeetCode_DSA/tree/main/0414-third-maximum-number/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -29,4 +30,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0206-reverse-linked-list](https://github.com/Chandushre/LeetCode_DSA/tree/main/0206-reverse-linked-list/) | Easy |
+## Sorting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0414-third-maximum-number](https://github.com/Chandushre/LeetCode_DSA/tree/main/0414-third-maximum-number/) | Easy |
 <!---LeetCode Topics End-->
