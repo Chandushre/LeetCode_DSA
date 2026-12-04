@@ -5,6 +5,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/Chandushre/LeetCode_DSA/tree/main/0001-two-sum/) | Easy |
+| [0036-valid-sudoku](https://github.com/Chandushre/LeetCode_DSA/tree/main/0036-valid-sudoku/) | Medium |
 | [0137-single-number-ii](https://github.com/Chandushre/LeetCode_DSA/tree/main/0137-single-number-ii/) | Medium |
 | [0217-contains-duplicate](https://github.com/Chandushre/LeetCode_DSA/tree/main/0217-contains-duplicate/) | Easy |
 | [0414-third-maximum-number](https://github.com/Chandushre/LeetCode_DSA/tree/main/0414-third-maximum-number/) | Easy |
@@ -12,6 +13,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/Chandushre/LeetCode_DSA/tree/main/0001-two-sum/) | Easy |
+| [0036-valid-sudoku](https://github.com/Chandushre/LeetCode_DSA/tree/main/0036-valid-sudoku/) | Medium |
 | [0217-contains-duplicate](https://github.com/Chandushre/LeetCode_DSA/tree/main/0217-contains-duplicate/) | Easy |
 ## String
 | Problem Name | Difficulty |
@@ -42,4 +44,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0137-single-number-ii](https://github.com/Chandushre/LeetCode_DSA/tree/main/0137-single-number-ii/) | Medium |
+## Matrix
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0036-valid-sudoku](https://github.com/Chandushre/LeetCode_DSA/tree/main/0036-valid-sudoku/) | Medium |
 <!---LeetCode Topics End-->
