@@ -10,6 +10,7 @@
 | [0049-group-anagrams](https://github.com/Chandushre/LeetCode_DSA/tree/main/0049-group-anagrams/) | Medium |
 | [0051-n-queens](https://github.com/Chandushre/LeetCode_DSA/tree/main/0051-n-queens/) | Hard |
 | [0053-maximum-subarray](https://github.com/Chandushre/LeetCode_DSA/tree/main/0053-maximum-subarray/) | Medium |
+| [0066-plus-one](https://github.com/Chandushre/LeetCode_DSA/tree/main/0066-plus-one/) | Easy |
 | [0137-single-number-ii](https://github.com/Chandushre/LeetCode_DSA/tree/main/0137-single-number-ii/) | Medium |
 | [0217-contains-duplicate](https://github.com/Chandushre/LeetCode_DSA/tree/main/0217-contains-duplicate/) | Easy |
 | [0414-third-maximum-number](https://github.com/Chandushre/LeetCode_DSA/tree/main/0414-third-maximum-number/) | Easy |
@@ -72,4 +73,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0053-maximum-subarray](https://github.com/Chandushre/LeetCode_DSA/tree/main/0053-maximum-subarray/) | Medium |
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0066-plus-one](https://github.com/Chandushre/LeetCode_DSA/tree/main/0066-plus-one/) | Easy |
 <!---LeetCode Topics End-->
