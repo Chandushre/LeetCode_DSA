@@ -6,6 +6,7 @@
 | ------- | ------- |
 | [0001-two-sum](https://github.com/Chandushre/LeetCode_DSA/tree/main/0001-two-sum/) | Easy |
 | [0036-valid-sudoku](https://github.com/Chandushre/LeetCode_DSA/tree/main/0036-valid-sudoku/) | Medium |
+| [0046-permutations](https://github.com/Chandushre/LeetCode_DSA/tree/main/0046-permutations/) | Medium |
 | [0049-group-anagrams](https://github.com/Chandushre/LeetCode_DSA/tree/main/0049-group-anagrams/) | Medium |
 | [0051-n-queens](https://github.com/Chandushre/LeetCode_DSA/tree/main/0051-n-queens/) | Hard |
 | [0137-single-number-ii](https://github.com/Chandushre/LeetCode_DSA/tree/main/0137-single-number-ii/) | Medium |
@@ -56,6 +57,7 @@
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0046-permutations](https://github.com/Chandushre/LeetCode_DSA/tree/main/0046-permutations/) | Medium |
 | [0051-n-queens](https://github.com/Chandushre/LeetCode_DSA/tree/main/0051-n-queens/) | Hard |
 ## Algorithm X
 | Problem Name | Difficulty |
