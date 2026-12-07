@@ -6,6 +6,7 @@
 | ------- | ------- |
 | [0001-two-sum](https://github.com/Chandushre/LeetCode_DSA/tree/main/0001-two-sum/) | Easy |
 | [0036-valid-sudoku](https://github.com/Chandushre/LeetCode_DSA/tree/main/0036-valid-sudoku/) | Medium |
+| [0042-trapping-rain-water](https://github.com/Chandushre/LeetCode_DSA/tree/main/0042-trapping-rain-water/) | Hard |
 | [0046-permutations](https://github.com/Chandushre/LeetCode_DSA/tree/main/0046-permutations/) | Medium |
 | [0049-group-anagrams](https://github.com/Chandushre/LeetCode_DSA/tree/main/0049-group-anagrams/) | Medium |
 | [0051-n-queens](https://github.com/Chandushre/LeetCode_DSA/tree/main/0051-n-queens/) | Hard |
@@ -30,6 +31,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/Chandushre/LeetCode_DSA/tree/main/0020-valid-parentheses/) | Easy |
+| [0042-trapping-rain-water](https://github.com/Chandushre/LeetCode_DSA/tree/main/0042-trapping-rain-water/) | Hard |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -72,9 +74,18 @@
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0042-trapping-rain-water](https://github.com/Chandushre/LeetCode_DSA/tree/main/0042-trapping-rain-water/) | Hard |
 | [0053-maximum-subarray](https://github.com/Chandushre/LeetCode_DSA/tree/main/0053-maximum-subarray/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0066-plus-one](https://github.com/Chandushre/LeetCode_DSA/tree/main/0066-plus-one/) | Easy |
+## Two Pointers
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0042-trapping-rain-water](https://github.com/Chandushre/LeetCode_DSA/tree/main/0042-trapping-rain-water/) | Hard |
+## Monotonic Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0042-trapping-rain-water](https://github.com/Chandushre/LeetCode_DSA/tree/main/0042-trapping-rain-water/) | Hard |
 <!---LeetCode Topics End-->
