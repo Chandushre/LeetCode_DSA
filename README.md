@@ -12,6 +12,7 @@
 | [0051-n-queens](https://github.com/Chandushre/LeetCode_DSA/tree/main/0051-n-queens/) | Hard |
 | [0053-maximum-subarray](https://github.com/Chandushre/LeetCode_DSA/tree/main/0053-maximum-subarray/) | Medium |
 | [0066-plus-one](https://github.com/Chandushre/LeetCode_DSA/tree/main/0066-plus-one/) | Easy |
+| [0085-maximal-rectangle](https://github.com/Chandushre/LeetCode_DSA/tree/main/0085-maximal-rectangle/) | Hard |
 | [0137-single-number-ii](https://github.com/Chandushre/LeetCode_DSA/tree/main/0137-single-number-ii/) | Medium |
 | [0217-contains-duplicate](https://github.com/Chandushre/LeetCode_DSA/tree/main/0217-contains-duplicate/) | Easy |
 | [0414-third-maximum-number](https://github.com/Chandushre/LeetCode_DSA/tree/main/0414-third-maximum-number/) | Easy |
@@ -32,6 +33,7 @@
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/Chandushre/LeetCode_DSA/tree/main/0020-valid-parentheses/) | Easy |
 | [0042-trapping-rain-water](https://github.com/Chandushre/LeetCode_DSA/tree/main/0042-trapping-rain-water/) | Hard |
+| [0085-maximal-rectangle](https://github.com/Chandushre/LeetCode_DSA/tree/main/0085-maximal-rectangle/) | Hard |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -58,6 +60,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0036-valid-sudoku](https://github.com/Chandushre/LeetCode_DSA/tree/main/0036-valid-sudoku/) | Medium |
+| [0085-maximal-rectangle](https://github.com/Chandushre/LeetCode_DSA/tree/main/0085-maximal-rectangle/) | Hard |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -76,6 +79,7 @@
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/Chandushre/LeetCode_DSA/tree/main/0042-trapping-rain-water/) | Hard |
 | [0053-maximum-subarray](https://github.com/Chandushre/LeetCode_DSA/tree/main/0053-maximum-subarray/) | Medium |
+| [0085-maximal-rectangle](https://github.com/Chandushre/LeetCode_DSA/tree/main/0085-maximal-rectangle/) | Hard |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -88,4 +92,5 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/Chandushre/LeetCode_DSA/tree/main/0042-trapping-rain-water/) | Hard |
+| [0085-maximal-rectangle](https://github.com/Chandushre/LeetCode_DSA/tree/main/0085-maximal-rectangle/) | Hard |
 <!---LeetCode Topics End-->
