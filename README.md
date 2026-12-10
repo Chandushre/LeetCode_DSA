@@ -13,6 +13,7 @@
 | [0053-maximum-subarray](https://github.com/Chandushre/LeetCode_DSA/tree/main/0053-maximum-subarray/) | Medium |
 | [0066-plus-one](https://github.com/Chandushre/LeetCode_DSA/tree/main/0066-plus-one/) | Easy |
 | [0085-maximal-rectangle](https://github.com/Chandushre/LeetCode_DSA/tree/main/0085-maximal-rectangle/) | Hard |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/Chandushre/LeetCode_DSA/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0137-single-number-ii](https://github.com/Chandushre/LeetCode_DSA/tree/main/0137-single-number-ii/) | Medium |
 | [0217-contains-duplicate](https://github.com/Chandushre/LeetCode_DSA/tree/main/0217-contains-duplicate/) | Easy |
 | [0414-third-maximum-number](https://github.com/Chandushre/LeetCode_DSA/tree/main/0414-third-maximum-number/) | Easy |
@@ -80,6 +81,7 @@
 | [0042-trapping-rain-water](https://github.com/Chandushre/LeetCode_DSA/tree/main/0042-trapping-rain-water/) | Hard |
 | [0053-maximum-subarray](https://github.com/Chandushre/LeetCode_DSA/tree/main/0053-maximum-subarray/) | Medium |
 | [0085-maximal-rectangle](https://github.com/Chandushre/LeetCode_DSA/tree/main/0085-maximal-rectangle/) | Hard |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/Chandushre/LeetCode_DSA/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
